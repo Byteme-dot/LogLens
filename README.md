@@ -42,7 +42,7 @@ LogLens/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/LogLens.git
+git clone https://github.com/Byteme-dot/LogLens.git
 cd LogLens
 ```
 
