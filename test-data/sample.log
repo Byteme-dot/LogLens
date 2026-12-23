@@ -1,0 +1,6 @@
+2026-12-20 10:00:01 INFO Server started
+2026-12-20 10:00:02 INFO Database connected
+2026-12-20 10:00:05 WARN High memory usage
+2026-12-20 10:00:08 ERROR Database timeout
+2026-12-20 10:00:09 INFO Retrying connection
+2026-12-20 10:00:12 ERROR Connection refused
